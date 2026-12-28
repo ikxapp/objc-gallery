@@ -268,7 +268,7 @@ static NSString *const kGridSection = @"Colors";
         [weakSelf presentViewController:content animated:YES completion:nil];
     }]];
     [sheets addArrangedSubview:[self button:@"Share sheet" handler:^{
-        UIActivityViewController *activity = [[UIActivityViewController alloc] initWithActivityItems:@[@"UIKit Gallery", [NSURL URLWithString:@"https://github.com/kxbuild/objc-gallery"]] applicationActivities:nil];
+        UIActivityViewController *activity = [[UIActivityViewController alloc] initWithActivityItems:@[@"UIKit Gallery", [NSURL URLWithString:@"https://github.com/ikxapp/objc-gallery"]] applicationActivities:nil];
         activity.popoverPresentationController.sourceView = weakSelf.view;
         activity.completionWithItemsHandler = ^(UIActivityType type, BOOL completed, NSArray *items, NSError *error) {
             weakSelf.result.text = completed ? [NSString stringWithFormat:@"Shared via %@", type] : @"Share cancelled";
